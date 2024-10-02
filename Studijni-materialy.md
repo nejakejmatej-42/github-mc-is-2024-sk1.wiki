@@ -1,9 +1,9 @@
 ## Zakladni git pojmy
-- `git clone`
-- `git fetch`
+- `git clone`- nakolnuje repozitar
+- `git fetch` - pretahne zmeny z githubu
 - `git branch`
 - `git pull`
-- `git push
+- `git push` - zmeni veci na githubu
 
 ## Identifikace pro Git
 
