@@ -4,6 +4,7 @@
 - `git branch`
 - `git pull`
 - `git push` - zmeni veci na githubu
+## Vzdy vyplnit Message s cislem ukolu - "#x Test"
 
 ## Identifikace pro Git
 
